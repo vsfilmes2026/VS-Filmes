@@ -1,11 +1,17 @@
+
 {
   "name": "vs-filmes-api",
   "version": "1.0.0",
   "private": true,
   "description": "API inicial do catálogo compartilhado do VS Filmes",
-  "main": "src/server.js",
-  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
-  "engines": { "node": "22" },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": "22"
+  },
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "better-sqlite3": "^11.8.1",
